@@ -1,0 +1,238 @@
+<mxfile host="app.diagrams.net" modified="2026-12-25T14:08:02Z" agent="drawio" version="26.0.0" type="device">
+  <diagram id="AutoCareOwnerT03SequenceRef01" name="Sequence Diagram">
+    <mxGraphModel dx="1400" dy="900" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2600" pageHeight="2120" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="frameSD" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="24" y="25" width="2553" height="2072" as="geometry" />
+        </mxCell>
+        <mxCell id="frameOpt" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="61" y="548" width="2450" height="1498" as="geometry" />
+        </mxCell>
+        <mxCell id="frameAltRequest" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="104" y="832" width="2398" height="1157" as="geometry" />
+        </mxCell>
+        <mxCell id="frameAltSlot" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="139" y="1146" width="2334" height="803" as="geometry" />
+        </mxCell>
+        <mxCell id="tabSD" value="sd Book Service Appointment" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=10;fontColor=#000000;fontFamily=Arial;fontSize=19;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="24" y="25" width="420" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="tabOpt" value="opt [owner selects a service type, date and time]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=10;fontColor=#000000;fontFamily=Arial;fontSize=19;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="61" y="548" width="620" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="tabAltReq" value="alt [request is invalid]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=10;fontColor=#000000;fontFamily=Arial;fontSize=19;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="104" y="832" width="360" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="tabAltSlot" value="alt [slot available]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=10;fontColor=#000000;fontFamily=Arial;fontSize=19;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="139" y="1146" width="300" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="divRequest" value="" style="endArrow=none;dashed=1;dashPattern=8 5;rounded=0;html=1;strokeColor=#000000;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="104" y="940" as="sourcePoint" />
+            <mxPoint x="2502" y="940" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="divSlot" value="" style="endArrow=none;dashed=1;dashPattern=8 5;rounded=0;html=1;strokeColor=#000000;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="139" y="1820" as="sourcePoint" />
+            <mxPoint x="2473" y="1820" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="guardValid" value="[request is valid]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=19;fontColor=#000000;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="126" y="953" width="220" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="guardSlotNo" value="[slot unavailable]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=19;fontColor=#000000;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="163" y="1836" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeActor" value="" style="endArrow=none;rounded=0;html=1;dashed=1;dashPattern=8 5;strokeColor=#000000;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="170" y="238" as="sourcePoint" />
+            <mxPoint x="170" y="2088" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="life_service" value="" style="endArrow=none;rounded=0;html=1;dashed=1;dashPattern=8 5;strokeColor=#000000;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="620" y="170" as="sourcePoint" />
+            <mxPoint x="620" y="2088" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="life_request" value="" style="endArrow=none;rounded=0;html=1;dashed=1;dashPattern=8 5;strokeColor=#000000;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1040" y="180" as="sourcePoint" />
+            <mxPoint x="1040" y="2088" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="life_gateway" value="" style="endArrow=none;rounded=0;html=1;dashed=1;dashPattern=8 5;strokeColor=#000000;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1450" y="169" as="sourcePoint" />
+            <mxPoint x="1450" y="2088" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="life_repository" value="" style="endArrow=none;rounded=0;html=1;dashed=1;dashPattern=8 5;strokeColor=#000000;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1860" y="181" as="sourcePoint" />
+            <mxPoint x="1860" y="2088" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifeAppointment" value="" style="endArrow=none;rounded=0;html=1;dashed=1;dashPattern=8 5;strokeColor=#000000;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2360" y="1264" as="sourcePoint" />
+            <mxPoint x="2360" y="1725" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m01" value="getBookingOptions(ownerId, vehicleId): BookingOptions" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;endSize=9;dashed=0;fontColor=#000000;fontFamily=Arial;fontSize=18;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="170" y="266" as="sourcePoint" />
+            <mxPoint x="613" y="266" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m02" value="getBookingOptions(vehicleId): BookingOptions" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;endSize=9;dashed=0;fontColor=#000000;fontFamily=Arial;fontSize=18;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="627" y="348" as="sourcePoint" />
+            <mxPoint x="1443" y="348" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m03" value="options: BookingOptions" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=2;endArrow=open;endFill=0;endSize=13;dashed=1;dashPattern=8 5;fontColor=#000000;fontFamily=Arial;fontSize=18;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1443" y="422" as="sourcePoint" />
+            <mxPoint x="627" y="422" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m04" value="options: BookingOptions" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=2;endArrow=open;endFill=0;endSize=13;dashed=1;dashPattern=8 5;fontColor=#000000;fontFamily=Arial;fontSize=18;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="613" y="493" as="sourcePoint" />
+            <mxPoint x="170" y="493" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m05" value="bookAppointment(request: AppointmentRequest): AppointmentConfirmation" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;endSize=9;dashed=0;fontColor=#000000;fontFamily=Arial;fontSize=18;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="170" y="638" as="sourcePoint" />
+            <mxPoint x="613" y="638" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m06" value="validate(): boolean" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;endSize=9;dashed=0;fontColor=#000000;fontFamily=Arial;fontSize=18;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="627" y="719" as="sourcePoint" />
+            <mxPoint x="1033" y="719" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m07" value="valid: boolean" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=2;endArrow=open;endFill=0;endSize=13;dashed=1;dashPattern=8 5;fontColor=#000000;fontFamily=Arial;fontSize=18;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1033" y="783" as="sourcePoint" />
+            <mxPoint x="627" y="783" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m08" value="error: INVALID_APPOINTMENT_REQUEST" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=2;endArrow=open;endFill=0;endSize=13;dashed=1;dashPattern=8 5;fontColor=#000000;fontFamily=Arial;fontSize=18;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="613" y="901" as="sourcePoint" />
+            <mxPoint x="170" y="901" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m09" value="reserveSlot(request): ReservationResult" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;endSize=9;dashed=0;fontColor=#000000;fontFamily=Arial;fontSize=18;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="627" y="1033" as="sourcePoint" />
+            <mxPoint x="1443" y="1033" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m10" value="result: ReservationResult" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=2;endArrow=open;endFill=0;endSize=13;dashed=1;dashPattern=8 5;fontColor=#000000;fontFamily=Arial;fontSize=18;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1443" y="1102" as="sourcePoint" />
+            <mxPoint x="627" y="1102" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m11" value="«create» new Appointment" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=2;endArrow=open;endFill=0;endSize=13;dashed=1;dashPattern=8 5;fontColor=#000000;fontFamily=Arial;fontSize=18;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="627" y="1248" as="sourcePoint" />
+            <mxPoint x="2255" y="1248" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m12" value="confirm(): void" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;endSize=9;dashed=0;fontColor=#000000;fontFamily=Arial;fontSize=18;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="627" y="1375" as="sourcePoint" />
+            <mxPoint x="2353" y="1375" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m13" value="save(appointment): Appointment" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;endSize=9;dashed=0;fontColor=#000000;fontFamily=Arial;fontSize=18;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="627" y="1454" as="sourcePoint" />
+            <mxPoint x="1853" y="1454" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m14" value="saved: Appointment" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=2;endArrow=open;endFill=0;endSize=13;dashed=1;dashPattern=8 5;fontColor=#000000;fontFamily=Arial;fontSize=18;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1853" y="1522" as="sourcePoint" />
+            <mxPoint x="627" y="1522" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m15" value="toConfirmation(): AppointmentConfirmation" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;endSize=9;dashed=0;fontColor=#000000;fontFamily=Arial;fontSize=18;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="627" y="1611" as="sourcePoint" />
+            <mxPoint x="2353" y="1611" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m16" value="confirmation: AppointmentConfirmation" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=2;endArrow=open;endFill=0;endSize=13;dashed=1;dashPattern=8 5;fontColor=#000000;fontFamily=Arial;fontSize=18;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2353" y="1686" as="sourcePoint" />
+            <mxPoint x="627" y="1686" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m17" value="confirmation: AppointmentConfirmation" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=2;endArrow=open;endFill=0;endSize=13;dashed=1;dashPattern=8 5;fontColor=#000000;fontFamily=Arial;fontSize=18;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="613" y="1761" as="sourcePoint" />
+            <mxPoint x="170" y="1761" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m18" value="error: SLOT_UNAVAILABLE" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=2;endArrow=open;endFill=0;endSize=13;dashed=1;dashPattern=8 5;fontColor=#000000;fontFamily=Arial;fontSize=18;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="613" y="1904" as="sourcePoint" />
+            <mxPoint x="170" y="1904" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="actor" value=":Vehicle Owner" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontFamily=Arial;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="105" y="118" width="130" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_service" value="&lt;u&gt;:AppointmentService&lt;/u&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontFamily=Arial;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="482.0" y="123" width="276" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_request" value="&lt;u&gt;:AppointmentRequest&lt;/u&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontFamily=Arial;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="909.0" y="134" width="262" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_gateway" value="&lt;u&gt;:ScheduleGateway&lt;/u&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontFamily=Arial;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1323.0" y="119" width="254" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_repository" value="&lt;u&gt;:AppointmentRepository&lt;/u&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontFamily=Arial;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1708.0" y="137" width="304" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_appointment" value="&lt;u&gt;:Appointment&lt;/u&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontFamily=Arial;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="2253.0" y="1216" width="214" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="actS1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="613" y="266" width="14" height="227" as="geometry" />
+        </mxCell>
+        <mxCell id="actS2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="613" y="638" width="14" height="1266" as="geometry" />
+        </mxCell>
+        <mxCell id="actReq" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1033" y="719" width="14" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="actG1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1443" y="348" width="14" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="actG2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1443" y="1033" width="14" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="actRepo" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1853" y="1454" width="14" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="actAppt" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="2353" y="1264" width="14" height="422" as="geometry" />
+        </mxCell>
+        <mxCell id="destroyAppointment" value="X" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#000000;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="2348" y="1710" width="24" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
